@@ -1,0 +1,238 @@
+canonical_identifier: bkk:krp/KR6w0059/v1
+canonical_location: https://kanripo.org/bkk/KR6w0059/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 藏經值畫一目錄
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D59/D59n9011.xml
+    old_id: D59n9011
+  edition:
+    short: bkk
+editions:
+- short: 國圖
+  label: 國圖
+  source_xml_id: wit.orig
+- short: D
+assets:
+  parts:
+  - {seq: 1, filename: KR6w0059_001.yaml, hash: 'sha256:2d3ee1d4fcf2cb2b86fb15b24e415dc5ba111edb03f5ded3cc0f7a945787bd9c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6w0059_001.markers.yaml, hash: 'sha256:e71429492ae225081ee97dab619e417280aa195dcdf2a0534a620ff1ae7f6310'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 21404
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 遵依北藏字號編次畫一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-2
+    span:
+    - body
+    - 24
+    - 24
+  label: 大乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-3
+    span:
+    - body
+    - 27
+    - 27
+  label: 般若部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-4
+    span:
+    - body
+    - 276
+    - 276
+  label: 寶積部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-5
+    span:
+    - body
+    - 639
+    - 639
+  label: 大集部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-6
+    span:
+    - body
+    - 979
+    - 979
+  label: 華嚴部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-7
+    span:
+    - body
+    - 1276
+    - 1276
+  label: 涅槃部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-8
+    span:
+    - body
+    - 1428
+    - 1428
+  label: 五大部外重譯經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-9
+    span:
+    - body
+    - 5642
+    - 5642
+  label: 小乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-10
+    span:
+    - body
+    - 5644
+    - 5644
+  label: 阿含部
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-11
+    span:
+    - body
+    - 11032
+    - 11032
+  label: 大乘律
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-12
+    span:
+    - body
+    - 11313
+    - 11313
+  label: 小乘律
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-13
+    span:
+    - body
+    - 12024
+    - 12024
+  label: 大乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-14
+    span:
+    - body
+    - 12964
+    - 12964
+  label: 小乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-15
+    span:
+    - body
+    - 13767
+    - 13767
+  label: 西土聖賢撰集
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-16
+    span:
+    - body
+    - 15498
+    - 15498
+  label: 此土著述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-17
+    span:
+    - body
+    - 18155
+    - 18155
+  label: 北藏󲉞南藏號附
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-18
+    span:
+    - body
+    - 18292
+    - 18292
+  label: 續藏經值畫一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-19
+    span:
+    - body
+    - 20321
+    - 20321
+  label: 又續藏經值畫一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0059_D_001-mulu-20
+    span:
+    - body
+    - 20809
+    - 20809
+  label: 藏經院所有
+  type: mulu
+  level: 1
+hash: sha256:9df9e55040e8205d5c3f9d0e8b1971465b6a5c7a517caed55eaacb40a50383d2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
