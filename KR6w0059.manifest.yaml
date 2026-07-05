@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 1, filename: KR6w0059_001.yaml, hash: 'sha256:2d3ee1d4fcf2cb2b86fb15b24e415dc5ba111edb03f5ded3cc0f7a945787bd9c'}
+  - {seq: 1, filename: KR6w0059_001.yaml, hash: 'sha256:29afacdc35b4273298d0674d433fe0ef8168a135e876b3319ac27a17e5bc8cb4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0059_001.markers.yaml, hash: 'sha256:e71429492ae225081ee97dab619e417280aa195dcdf2a0534a620ff1ae7f6310'}
+  - {seq: 1, role: markers, filename: assets/KR6w0059_001.markers.yaml, hash: 'sha256:c679819d1d58185fbcdfb37fda5930ef021273b9150c4efc5d31f1d36eb049f4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -232,7 +232,4 @@ table_of_contents:
   label: 藏經院所有
   type: mulu
   level: 1
-hash: sha256:9df9e55040e8205d5c3f9d0e8b1971465b6a5c7a517caed55eaacb40a50383d2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:53f0edf47d8f596dabfa7b26e2d2082989270c6d1bf873af2b3866d914f5e6e0
