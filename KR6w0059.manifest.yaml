@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6w0059/v1
 canonical_location: https://kanripo.org/bkk/KR6w0059/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 藏經值畫一目錄
   source:
@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 1, filename: KR6w0059_001.yaml, hash: 'sha256:29afacdc35b4273298d0674d433fe0ef8168a135e876b3319ac27a17e5bc8cb4'}
+  - {seq: 1, filename: KR6w0059_001.yaml, hash: 'sha256:14abf17a307d743e3366056183298f3e5aa3bfcd02027089ab7b9ed9b4f840c5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0059_001.markers.yaml, hash: 'sha256:c679819d1d58185fbcdfb37fda5930ef021273b9150c4efc5d31f1d36eb049f4'}
+  - {seq: 1, role: markers, filename: assets/KR6w0059_001.markers.yaml, hash: 'sha256:6b644ad02fc3c4974a6e8ec08fb7c787716efdaec213d358117d3858423f5ef1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -232,4 +232,7 @@ table_of_contents:
   label: 藏經院所有
   type: mulu
   level: 1
-hash: sha256:53f0edf47d8f596dabfa7b26e2d2082989270c6d1bf873af2b3866d914f5e6e0
+hash: sha256:64d24613a19e6b6779c9e363a2d4cc3486630766dad032e28553c9812b75e349
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
